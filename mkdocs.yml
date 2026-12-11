@@ -1,0 +1,5 @@
+site_name: Справочник судоводителя ГИМС
+docs_dir: docs
+theme: readthedocs
+nav:
+  - Главная: index.md
